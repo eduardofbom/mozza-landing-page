@@ -72,3 +72,23 @@ select:user-invalid {
 .mozza-scroll::-webkit-scrollbar-thumb:hover {
   background: rgba(198, 164, 108, 0.45);
 }
+
+@keyframes mozza-float-down {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+.animate-mozza-float-down {
+  animation: mozza-float-down 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-mozza-float-down {
+    animation: none;
+  }
+}

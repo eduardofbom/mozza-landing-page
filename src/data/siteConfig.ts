@@ -32,14 +32,14 @@ export const siteConfig: SiteConfig = {
       en: 'Atalaia Nova • Barra dos Coqueiros, SE',
     },
     // TODO: substituir pela rua e número oficiais quando confirmados
-    fullAddress: 'Atalaia Nova — Barra dos Coqueiros, Sergipe',
+    fullAddress: 'R. Senador Pompeu, 331 - Atalaia Nova, Barra dos Coqueiros - SE',
     neighborhood: 'Atalaia Nova',
     cityState: 'Barra dos Coqueiros, SE',
     // TODO: substituir pelo link exato do pin oficial no Google Maps
     googleMapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=Mozza+Sushi+Atalaia+Nova+Barra+dos+Coqueiros+SE',
+      'https://www.google.com/maps/place/R.+Senador+Pompeu,+331+-+Atalaia+Nova,+Barra+dos+Coqueiros+-+SE,+49140-000/@-10.9197191,-37.0684954,14z/data=!4m6!3m5!1s0x71ab40c6bebfc47:0xba57da00c265f48f!8m2!3d-10.9446565!4d-37.0335954!16s%2Fg%2F11v0_3l0c3?entry=tts&g_ep=EgoyMDI2MTIwMi4wIOC7DCoASAFQAw%3D%3D&skid=26e302a0-2ba5-4187-afcd-aeb66f3ba01b',
     wazeUrl:
-      'https://waze.com/ul?q=Atalaia%20Nova%2C%20Barra%20dos%20Coqueiros%20-%20SE',
+      'https://ul.waze.com/ul?place=ChIJR_zrawy0GgcRj_RlwgDaV7o&ll=-10.94465650%2C-37.03359540&navigate=yes&utm_campaign=live_map&utm_source=waze_website&utm_medium=lm_share_location',
   },
   hours: {
     display: {

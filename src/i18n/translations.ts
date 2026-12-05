@@ -14,6 +14,12 @@ export const UI_COPY = {
     pt: 'Selecionar idioma',
     en: 'Select language',
   },
+  modal: {
+    scrollMoreAria: {
+      pt: 'Rolar para ver mais conteúdo',
+      en: 'Scroll down to see more content',
+    },
+  },
   hero: {
     reserveCta: {
       pt: 'Reservar mesa',

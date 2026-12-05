@@ -104,9 +104,10 @@ export function ReservationModal({
       onClose={onClose}
       labelledBy="reservation-modal-title"
       closeLabel={t(UI_COPY.reservationModal.closeAria, locale)}
+      scrollMoreLabel={t(UI_COPY.modal.scrollMoreAria, locale)}
       maxWidthClass="max-w-lg"
     >
-      <div className="mozza-scroll max-h-[88dvh] overflow-y-auto">
+      <div>
         <div className="sticky top-0 z-10 border-b border-washi/8 bg-basalt/95 px-6 pt-6 pb-4 pr-16 backdrop-blur-md sm:px-8 sm:pt-7 sm:pr-16">
           <p className="text-[10px] font-medium tracking-[0.26em] text-kintsugi uppercase">
             {t(UI_COPY.reservationModal.eyebrow, locale)}

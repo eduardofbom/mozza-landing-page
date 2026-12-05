@@ -1,4 +1,3 @@
-import { useEffect, useRef } from 'react';
 import { ArrowLeft, ArrowRight, Sparkles } from 'lucide-react';
 import { UI_COPY, t } from '../i18n/translations';
 import type { CatalogItem, Locale } from '../types';
@@ -24,15 +23,6 @@ export function ItemDetailModal({
   onNavigateToPairing,
   onGoBack,
 }: ItemDetailModalProps) {
-  const scrollContainerRef = useRef<HTMLDivElement>(null);
-
-  // Scroll modal back to top smoothly whenever user cross-navigates to a paired item
-  useEffect(() => {
-    if (item && scrollContainerRef.current) {
-      scrollContainerRef.current.scrollTop = 0;
-    }
-  }, [item]);
-
   const pairedItem = item
     ? findCatalogItemById(allItems, item.pairedItemId)
     : undefined;
@@ -43,13 +33,12 @@ export function ItemDetailModal({
       onClose={onClose}
       labelledBy="item-detail-title"
       closeLabel={t(UI_COPY.itemModal.closeAria, locale)}
+      scrollMoreLabel={t(UI_COPY.modal.scrollMoreAria, locale)}
+      scrollResetKey={item?.id}
       maxWidthClass="max-w-2xl"
     >
       {item ? (
-        <div
-          ref={scrollContainerRef}
-          className="mozza-scroll max-h-[88dvh] overflow-y-auto"
-        >
+        <div>
           {/* Enlarged Hero Image */}
           <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-dark sm:aspect-[16/10]">
             <img
