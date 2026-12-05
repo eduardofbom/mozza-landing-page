@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sumi: #0a0a0b;
+  --color-basalt: #121215;
+  --color-slate-dark: #1a1a1f;
+  --color-washi: #f4f1ea;
+  --color-ash: #9e9a92;
+  --color-kintsugi: #c6a46c;
+  --color-kintsugi-light: #d9bc8c;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-sumi);
+  color: var(--color-washi);
+  font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Native <dialog> modal scroll containment & backdrop styling (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  max-width: min(94vw, 44rem);
+  max-height: 90dvh;
+  background: transparent;
+  padding: 0;
+  border: 0;
+  color: var(--color-washi);
+}
+
+dialog::backdrop {
+  background-color: rgba(5, 5, 7, 0.82);
+  backdrop-filter: blur(8px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Validation feedback only after interaction (:user-invalid) */
+input:user-invalid,
+textarea:user-invalid,
+select:user-invalid {
+  border-color: rgba(224, 122, 122, 0.75);
+}
+
+/* Subtle custom scrollbar for dark modal interiors */
+.mozza-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.mozza-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.mozza-scroll::-webkit-scrollbar-thumb {
+  background: rgba(244, 241, 234, 0.16);
+  border-radius: 9999px;
+}
+
+.mozza-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(198, 164, 108, 0.45);
+}

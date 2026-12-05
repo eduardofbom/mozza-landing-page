@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Mozza Sushi — Culinária Japonesa &amp; Mixologia Autoral | Atalaia Nova</title>
+    <meta
+      name="description"
+      content="Mozza Sushi em Atalaia Nova, Barra dos Coqueiros (SE). Minimalismo oriental, culinária japonesa autoral e coquetelaria de assinatura em uma experiência noturna e intimista."
+    />
+    <meta name="theme-color" content="#0A0A0B" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph / WhatsApp & Instagram Share Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mozza Sushi" />
+    <meta property="og:title" content="Mozza Sushi — Culinária Japonesa &amp; Mixologia Autoral" />
+    <meta
+      property="og:description"
+      content="Uma experiência de destino em Atalaia Nova, Barra dos Coqueiros. Descubra nossa vitrine gastronômica, carta autoral de drinks e solicite sua reserva."
+    />
+    <meta property="og:image" content="/images/hero-mozza.jpg" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mozza Sushi — Culinária Japonesa &amp; Mixologia Autoral" />
+    <meta
+      name="twitter:description"
+      content="Culinária japonesa autoral e mixologia de assinatura em Atalaia Nova, Barra dos Coqueiros (SE)."
+    />
+    <meta name="twitter:image" content="/images/hero-mozza.jpg" />
+
+    <!-- Editorial Typography: Cormorant Garamond + Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data: Restaurant (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Mozza Sushi",
+        "description": "Culinária japonesa autoral e mixologia de assinatura em ambiente noturno e intimista.",
+        "servesCuisine": ["Japanese", "Sushi", "Craft Cocktails"],
+        "image": "/images/hero-mozza.jpg",
+        "telephone": "+55-79-9192-8390",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Atalaia Nova",
+          "addressLocality": "Barra dos Coqueiros",
+          "addressRegion": "SE",
+          "addressCountry": "BR"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "17:00",
+            "closes": "22:00"
+          }
+        ],
+        "sameAs": ["https://www.instagram.com/mozza.sushi/"]
+      }
+    </script>
+  </head>
+  <body class="bg-[#0A0A0B] text-[#F4F1EA] antialiased selection:bg-[#C6A46C]/30 selection:text-[#F4F1EA]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
